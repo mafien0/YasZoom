@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "cc.mafien0.yaszoom.mixin",
-	"compatibilityLevel": "JAVA_21",
+	"package": "fyi.mafien0.yaszoom.mixin",
+	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-      "YasZoomMixin",
+      "YasZoomMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -1,6 +1,6 @@
-package cc.mafien0.yaszoom.mixin;
+package fyi.mafien0.yaszoom.mixin;
 
-import cc.mafien0.yaszoom.YasZoom;
+import fyi.mafien0.yaszoom.YasZoom;
 
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;

@@ -17,9 +17,9 @@
 	"entrypoints": {
 		"client": [
 			{
-				"value": "cc.mafien0.yaszoom.YasZoom",
+				"value": "fyi.mafien0.yaszoom.YasZoom",
 				"adapter": "kotlin"
-        }
+            }
 		]
 	},
 	"mixins": [
@@ -31,11 +31,8 @@
 	"depends": {
 		"fabricloader": ">=${fabricloader}",
 		"minecraft": "~${minecraft}",
-		"java": ">=21",
+		"java": ">=25",
 		"fabric-api": "*",
 		"fabric-language-kotlin": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
 	}
 }
